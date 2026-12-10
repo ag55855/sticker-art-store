@@ -1,4 +1,4 @@
-// @ts-expect-error: install with `npm install @neondatabase/serverless`
+
 import { neon } from '@neondatabase/serverless';
 
 if (!process.env.DATABASE_URL) {
